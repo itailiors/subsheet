@@ -26,6 +26,7 @@ import {
 } from './session';
 import { HISTOGRAM_LABELS, movesProgress, recordSession } from './stats';
 import { type ThemeName, type DaySave, loadSave, writeSave } from './store';
+import { buildHubRecord, writeHubRecord } from './hubRecord';
 
 /** Flip to false (VITE_LAB_BRIDGE=fallback) to ship the degraded `?move=<slug>&from=reharm` link before Lab deploys L1-L3. */
 const LAB_BRIDGE_LIVE = import.meta.env.VITE_LAB_BRIDGE !== 'fallback';
@@ -92,7 +93,10 @@ export function startApp(): void {
     half: 'first', ab: 'sub', finaleAb: 'reharmed', override: null,
     drafts: {}, zeroPt: {}, tensionsOpen: false, otherMovesOpen: false, moveFilter: 'all', audition: null, examples: {},
   };
-  const persist = () => writeSave(save);
+  const persist = () => {
+    writeSave(save);
+    if (s.isDaily) writeHubRecord(buildHubRecord(puzzle, locks, save.stats));
+  };
 
   // ------------------------------------------------------------------
   // Drafts and plans
