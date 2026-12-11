@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUB SHEET · daily lead-sheet reharmonization</title>
+  <meta name="description" content="Hear an 8-bar lead sheet, reharmonize five highlighted bars, and land rare functional moves without clashing with the melody.">
+  <meta property="og:title" content="SUB SHEET">
+  <meta property="og:image" content="./assets/brand/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="./assets/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.png">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- VIEW 1: chart cover and audio-unlock gate -->
+  <section id="cover-gate" class="cover-gate" aria-label="Chart cover">
+    <div class="cover-folio">
+      <div class="cover-meta-row">
+        <span id="cover-issue" class="mono-tag">ISSUE NO. 001</span>
+        <span id="cover-date" class="mono-tag">2026-12-07</span>
+      </div>
+
+      <div class="cover-brand">
+        <img src="./assets/brand/logo.svg" alt="SUB SHEET" class="cover-logo">
+      </div>
+
+      <div class="cover-title-block">
+        <span class="cover-kicker">TODAY'S LEAD SHEET</span>
+        <h1 id="cover-title" class="cover-title">"Porch Light"</h1>
+        <div id="cover-specs" class="cover-specs"></div>
+      </div>
+
+      <div id="cover-excerpt" class="cover-excerpt" aria-hidden="true"></div>
+
+      <p class="cover-blurb">
+        Hear the 8-bar chart, reharmonize five highlighted bars, and land rare functional moves without clashing with the melody.
+      </p>
+
+      <div class="cover-actions">
+        <button id="btn-unlock-audio" type="button" class="btn-primary btn-cover-play">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></svg>
+          <span id="cover-play-label">Play Chart &amp; Unlock Audio</span>
+        </button>
+        <div class="cover-secondary-row">
+          <button id="btn-cover-muted" type="button" class="btn-ghost">Open Muted</button>
+          <button id="btn-cover-howto" type="button" class="btn-ghost">15s Guide</button>
+          <button id="btn-cover-theme" type="button" class="btn-ghost">Switch Theme</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="app-shell" class="app-shell">
+    <header class="top-header">
+      <div class="header-left">
+        <button id="btn-open-cover" type="button" class="brand-compact" title="View Chart Cover">
+          <img src="./assets/brand/favicon.svg" alt="" class="brand-mark-mini">
+          <div class="brand-text-stack">
+            <span id="hdr-issue" class="issue-label">SUB SHEET #1</span>
+            <span id="hdr-title" class="tune-name">"Porch Light"</span>
+          </div>
+        </button>
+        <span id="hdr-key" class="key-chip">C Maj · 96</span>
+      </div>
+
+      <div class="header-right">
+        <div class="score-readout" aria-label="Cumulative score">
+          <span id="header-score" class="score-value">0</span>
+          <span class="score-denom">/500</span>
+        </div>
+
+        <button id="btn-theme-toggle" type="button" class="icon-btn" aria-label="Toggle theme" title="Paper / Jazz Club Theme">
+          <svg id="icon-theme-paper" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg id="icon-theme-club" class="icon is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+        </button>
+
+        <button id="btn-audio-toggle" type="button" class="icon-btn" aria-label="Toggle audio" title="Mute / Unmute">
+          <svg id="icon-sound-on" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+          <svg id="icon-sound-muted" class="icon is-hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="21" y1="9" x2="15" y2="15"/><line x1="15" y1="9" x2="21" y2="15"/></svg>
+        </button>
+
+        <button id="btn-open-moves" type="button" class="icon-btn" aria-label="Move Encyclopedia" title="12 Canonical Moves">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><line x1="9" y1="8" x2="16" y2="8"/><line x1="9" y1="12" x2="14" y2="12"/></svg>
+        </button>
+
+        <button id="btn-open-stats" type="button" class="icon-btn" aria-label="Stats and Settings" title="Stats &amp; Settings">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="20" x2="19" y2="20"/><rect x="6" y="12" width="3" height="8"/><rect x="10.5" y="6" width="3" height="14"/><rect x="15" y="10" width="3" height="10"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <nav class="round-strip" aria-label="Round progression">
+      <div id="round-pips" class="round-pips"></div>
+      <div class="round-meta-actions">
+        <button id="btn-open-howto" type="button" class="mini-pill-btn">? Guide</button>
+        <button id="btn-open-finale" type="button" class="mini-pill-btn is-accent is-hidden">Finale</button>
+      </div>
+    </nav>
+
+    <main class="workspace-grid">
+      <section class="chart-column" aria-label="Lead sheet chart">
+        <article class="lead-sheet-card">
+          <div class="sheet-title-bar">
+            <div class="sheet-title-left">
+              <span class="rehearsal-meter">4/4</span>
+              <span id="sheet-tune-head" class="sheet-tune-head">Porch Light</span>
+            </div>
+            <div class="sheet-title-right">
+              <span id="ab-status-chip" class="ab-status-chip">YOUR SUB</span>
+              <span id="sheet-tempo-note" class="sheet-tempo-note">♩= 96</span>
+            </div>
+          </div>
+
+          <div class="spotlight-rail">
+            <div class="spotlight-context">
+              <span id="spotlight-round-badge" class="spotlight-round-tag">R1 · BAR 01</span>
+              <span class="spotlight-orig">
+                Orig: <strong id="spotlight-orig-chord">Cmaj7</strong>
+              </span>
+              <span class="resolution-chip" title="Resolves into original next chord">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="19" y2="12"/><polyline points="14 7 20 12 14 17"/><line x1="3" y1="9" x2="3" y2="15"/></svg>
+                <strong id="spotlight-next-chord">Am7</strong>
+              </span>
+            </div>
+
+            <div class="melody-rail" aria-label="Target bar melody notes">
+              <span class="melody-rail-label">MELODY</span>
+              <div id="melody-pills" class="melody-pills"></div>
+            </div>
+          </div>
+
+          <div class="systems-wrap">
+            <div class="system-row">
+              <div class="rehearsal-box" aria-hidden="true">A</div>
+              <div id="system-a" class="bars-grid" role="group" aria-label="Bars 1 to 4"></div>
+            </div>
+            <div class="system-row">
+              <div class="rehearsal-box" aria-hidden="true">B</div>
+              <div id="system-b" class="bars-grid" role="group" aria-label="Bars 5 to 8"></div>
+            </div>
+          </div>
+
+          <div class="bar-mode-footer">
+            <div class="mode-segmented" role="group" aria-label="Target bar chord mode">
+              <button id="btn-mode-single" type="button" class="mode-seg-btn is-active">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><line x1="7.5" y1="12" x2="16.5" y2="12"/></svg>
+                <span>Single Bar</span>
+              </button>
+              <button id="btn-mode-split" type="button" class="mode-seg-btn">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><line x1="12" y1="5" x2="12" y2="19" stroke-dasharray="2.5 2.5"/><path d="M6.5 12h2M15.5 12h2"/></svg>
+                <span>Split (½ + ½)</span>
+              </button>
+            </div>
+            <span id="mode-lock-note" class="mode-lock-note is-hidden">R5 Boss: Split Only</span>
+          </div>
+        </article>
+
+        <section id="feedback-card" class="feedback-card" aria-live="polite"></section>
+      </section>
+
+      <aside class="dock-column" aria-label="Chord selector dock">
+        <div class="chord-dock">
+          <div class="dock-transport-row">
+            <button id="btn-play-chart" type="button" class="dock-play-btn" aria-label="Play 8-bar chart">
+              <svg id="play-btn-icon" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" fill-opacity="0.16"/></svg>
+              <span id="play-btn-label">Play</span>
+            </button>
+
+            <div class="ab-toggle" role="group" aria-label="Audition Vanilla vs Your Sub">
+              <button id="btn-ab-vanilla" type="button" class="ab-btn">Vanilla</button>
+              <button id="btn-ab-sub" type="button" class="ab-btn is-active">Your Sub</button>
+            </div>
+
+            <button id="btn-lock-sub" type="button" class="btn-primary dock-lock-btn">LOCK SUB</button>
+          </div>
+
+          <div id="half-selector-row" class="half-selector-row is-hidden">
+            <button id="btn-half-first" type="button" class="half-slot-btn is-selected">
+              <span class="half-beats">Beats 1–2</span>
+              <strong id="half-first-chord" class="half-chord">Fm7</strong>
+            </button>
+            <button id="btn-half-second" type="button" class="half-slot-btn">
+              <span class="half-beats">Beats 3–4</span>
+              <strong id="half-second-chord" class="half-chord">Bb7</strong>
+            </button>
+          </div>
+
+          <div class="selector-group">
+            <div class="selector-label-row">
+              <span class="selector-label">1 · ROOT</span>
+              <span id="draft-target-readout" class="draft-readout">Editing Whole Bar: <strong>Bb7</strong></span>
+            </div>
+            <div id="root-grid" class="root-grid" role="group" aria-label="Chord root selector"></div>
+          </div>
+
+          <div class="selector-group">
+            <div class="selector-label-row">
+              <span class="selector-label">2 · QUALITY</span>
+              <button id="btn-toggle-tensions" type="button" class="tension-drawer-toggle">+ Alt / Bass ▾</button>
+            </div>
+            <div id="quality-row" class="quality-row" role="group" aria-label="Chord quality selector"></div>
+            <div id="tension-drawer" class="tension-drawer is-hidden">
+              <div class="tension-subrow">
+                <span class="tension-sublabel">MORE</span>
+                <div id="more-quality-chips" class="tension-chips"></div>
+              </div>
+              <div class="tension-subrow">
+                <span class="tension-sublabel">EXT / ALT</span>
+                <div id="alteration-chips" class="tension-chips"></div>
+              </div>
+              <div class="tension-subrow">
+                <span class="tension-sublabel">SLASH BASS</span>
+                <div id="slash-chips" class="tension-chips"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- VIEW 6: session finale and Reharm Lab bridge -->
+  <div id="modal-finale" class="modal-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="finale-title">
+    <div class="modal-sheet modal-lg">
+      <div class="modal-head">
+        <div>
+          <span id="finale-kicker" class="mono-tag">SESSION COMPLETE · SUB SHEET #1</span>
+          <h2 id="finale-title" class="modal-title">"Porch Light" Finale</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" data-close-modal="modal-finale" aria-label="Close finale">✕</button>
+      </div>
+
+      <div class="finale-hero">
+        <div class="finale-score-box">
+          <span class="finale-score-label">SESSION TOTAL</span>
+          <div class="finale-score-num"><span id="finale-total">0</span><small>/500</small></div>
+        </div>
+        <div class="finale-emoji-strip" id="finale-emoji-strip"></div>
+      </div>
+
+      <div class="finale-ab-bar">
+        <span>Full Chart Playback:</span>
+        <div class="ab-toggle" role="group" aria-label="Finale chart A/B toggle">
+          <button id="btn-finale-vanilla" type="button" class="ab-btn">Vanilla Chart</button>
+          <button id="btn-finale-reharmed" type="button" class="ab-btn is-active">Full Reharmed</button>
+        </div>
+      </div>
+
+      <div id="finale-rounds-list" class="finale-rounds-list"></div>
+
+      <div class="finale-stamps-section">
+        <span class="selector-label">TODAY'S EARNED MOVE STAMPS</span>
+        <div id="finale-stamps-row" class="finale-stamps-row"></div>
+      </div>
+
+      <div class="finale-cta-stack">
+        <a id="btn-reharm-lab-bridge" class="btn-primary btn-bridge" href="#" target="_blank" rel="noopener">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M10 14 20 4"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/><path d="M7 17c1.5-2.5 3.5-2.5 5 0"/></svg>
+          <span>Remix in Reharm Lab →</span>
+        </a>
+        <button id="btn-open-share" type="button" class="btn-secondary">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><polyline points="16 6 12 2 8 6"/><line x1="12" y1="2" x2="12" y2="15"/></svg>
+          <span>Share Scorecard</span>
+        </button>
+      </div>
+      <div id="bridge-url-preview" class="bridge-url-preview"></div>
+    </div>
+  </div>
+
+  <!-- VIEW 7: share modal -->
+  <div id="modal-share" class="modal-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="share-title">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <div>
+          <span class="mono-tag">SPOILER-FREE SCORECARD</span>
+          <h2 id="share-title" class="modal-title">Share Your Sheet</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" data-close-modal="modal-share" aria-label="Close share">✕</button>
+      </div>
+      <pre id="share-card-text" class="share-card-pre"></pre>
+      <div id="share-url-line" class="bridge-url-preview"></div>
+      <button id="btn-copy-share" type="button" class="btn-primary btn-full">Copy Scorecard</button>
+    </div>
+  </div>
+
+  <!-- VIEW 8A: move encyclopedia -->
+  <div id="drawer-moves" class="modal-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="moves-title">
+    <div class="modal-sheet modal-lg">
+      <div class="modal-head">
+        <div>
+          <span class="mono-tag">KRILLION HARMONIC ARCHIVE</span>
+          <h2 id="moves-title" class="modal-title">12 Canonical Lead-Sheet Moves</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" data-close-modal="drawer-moves" aria-label="Close encyclopedia">✕</button>
+      </div>
+      <div id="moves-filter-bar" class="moves-filter-bar"></div>
+      <div id="moves-grid" class="moves-grid"></div>
+    </div>
+  </div>
+
+  <!-- VIEW 8B: 15-second guide -->
+  <div id="modal-howto" class="modal-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="howto-title">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <div>
+          <span class="mono-tag">15-SECOND GUIDE</span>
+          <h2 id="howto-title" class="modal-title">How to Play SUB SHEET</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" data-close-modal="modal-howto" aria-label="Close guide">✕</button>
+      </div>
+      <ol class="howto-steps">
+        <li class="howto-step">
+          <span class="howto-num">01</span>
+          <div>
+            <h3>Hear the 8-Bar Lead Sheet</h3>
+            <p>Each day brings a fresh 8-bar standard. Strong melody pills above the amber target bar show which notes your chord must support.</p>
+          </div>
+        </li>
+        <li class="howto-step">
+          <span class="howto-num">02</span>
+          <div>
+            <h3>Swap or Split the Highlighted Bar</h3>
+            <p>Pick a single chord or tap <strong>Split (½ + ½)</strong> to play two chords (Beats 1–2 | Beats 3–4) resolving into the next original chord.</p>
+          </div>
+        </li>
+        <li class="howto-step">
+          <span class="howto-num">03</span>
+          <div>
+            <h3>Rare Functional Moves Score Higher</h3>
+            <p>Earn <strong>Common (20–35)</strong>, <strong>Smooth (40–60)</strong>, <strong>Spicy (65–84)</strong>, or <strong>Master (85–100)</strong> stamps plus Melody Color &amp; Voice Leading bonuses. Legal non-moves score 0.</p>
+          </div>
+        </li>
+      </ol>
+      <button type="button" class="btn-primary btn-full" data-close-modal="modal-howto">Got It — Back to Chart</button>
+    </div>
+  </div>
+
+  <!-- VIEW 8C: stats and settings -->
+  <div id="modal-stats" class="modal-overlay is-hidden" role="dialog" aria-modal="true" aria-labelledby="stats-title">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <div>
+          <span class="mono-tag">PLAYER LOGBOOK</span>
+          <h2 id="stats-title" class="modal-title">Stats &amp; Preferences</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" data-close-modal="modal-stats" aria-label="Close stats">✕</button>
+      </div>
+      <div id="stats-kpis" class="stats-kpi-grid"></div>
+      <div id="stats-histogram" class="histogram-box"></div>
+      <div class="settings-row">
+        <span>Visual Theme</span>
+        <div class="ab-toggle">
+          <button id="btn-set-paper" type="button" class="ab-btn is-active">Paper</button>
+          <button id="btn-set-club" type="button" class="ab-btn">Jazz Club</button>
+        </div>
+      </div>
+      <div class="settings-row">
+        <span>Sound</span>
+        <div class="ab-toggle">
+          <button id="btn-set-sound-on" type="button" class="ab-btn is-active">On</button>
+          <button id="btn-set-sound-off" type="button" class="ab-btn">Muted</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

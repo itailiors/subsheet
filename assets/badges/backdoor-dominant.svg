@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Backdoor Cadence Stamp">
+  <defs>
+    <filter id="ink-press-bd" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="61" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" fill="#F5EFE0"/>
+  <g filter="url(#ink-press-bd)" stroke="#B44314" fill="none">
+    <path d="M48 36 H208 V50 H220 V206 H208 V220 H48 V206 H36 V50 H48 Z" stroke-width="5.5" stroke-linejoin="miter"/>
+    <!-- Arched jazz-club backdoor -->
+    <path d="M126 190 V106 A36 36 0 0 1 198 106 V190 Z" stroke-width="4.5"/>
+    <rect x="155" y="64" width="14" height="12" fill="#F5EFE0" stroke-width="3"/>
+    <path d="M134 190 V108 A28 28 0 0 1 190 108 V190" fill="#B44314" stroke="none"/>
+    <!-- Ajar swinging door -->
+    <polygon points="188,104 162,114 162,178 188,190" fill="#F5EFE0" stroke="#B44314" stroke-width="3"/>
+    <rect x="169" y="130" width="13" height="10" fill="#B44314" stroke="none"/>
+    <!-- Whole-step upward cadence arrows -->
+    <path d="M58 164 H80 L114 132 L124 142 L148 118" stroke-width="5" stroke-linecap="square"/>
+    <polygon points="154,112 134,116 148,130" fill="#B44314" stroke="none"/>
+    <path d="M58 186 H80 L114 156 L124 166 L146 144" stroke-width="5" stroke-linecap="square"/>
+    <polygon points="154,136 132,142 146,158" fill="#B44314" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" role="img" aria-label="SUB SHEET favicon">
+  <rect width="32" height="32" rx="4" fill="#F5EFE0"/>
+  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="3.25" stroke="#1A1714" stroke-width="1.5"/>
+  <rect x="6" y="10" width="20" height="12" rx="1" fill="#F6BF38" transform="rotate(-4 16 16)"/>
+  <line x1="6.5" y1="6" x2="6.5" y2="26" stroke="#1B366B" stroke-width="2.2"/>
+  <line x1="9.5" y1="6" x2="9.5" y2="26" stroke="#1B366B" stroke-width="1.1"/>
+  <line x1="16" y1="7" x2="16" y2="25" stroke="#1A1714" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+  <path d="M11.5 13H20.5M18.2 10.7L20.5 13L18.2 15.3" stroke="#1A1714" stroke-width="1.6" stroke-linecap="square"/>
+  <path d="M20.5 19H11.5M13.8 16.7L11.5 19L13.8 21.3" stroke="#1A1714" stroke-width="1.6" stroke-linecap="square"/>
+  <line x1="22.5" y1="6" x2="22.5" y2="26" stroke="#1B366B" stroke-width="1.1"/>
+  <line x1="25.5" y1="6" x2="25.5" y2="26" stroke="#1B366B" stroke-width="2.2"/>
+</svg>

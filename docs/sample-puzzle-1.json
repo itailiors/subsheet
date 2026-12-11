@@ -1,0 +1,326 @@
+{
+  "schema": 1,
+  "puzzleNumber": 1,
+  "dateKey": "2026-12-07",
+  "chart": {
+    "schema": 1,
+    "chartId": "subsheet-0001",
+    "title": "Porch Light",
+    "key": {
+      "tonic": "C",
+      "mode": "major"
+    },
+    "meter": [
+      4,
+      4
+    ],
+    "tempo": 96,
+    "bars": [
+      {
+        "bar": 1,
+        "chord": {"root":"C","quality":"maj7","extensions":[],"alterations":[],"symbol":"Cmaj7"}
+      },
+      {
+        "bar": 2,
+        "chord": {"root":"A","quality":"m7","extensions":[],"alterations":[],"symbol":"Am7"}
+      },
+      {
+        "bar": 3,
+        "chord": {"root":"D","quality":"m7","extensions":[],"alterations":[],"symbol":"Dm7"}
+      },
+      {
+        "bar": 4,
+        "chord": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"}
+      },
+      {
+        "bar": 5,
+        "chord": {"root":"C","quality":"maj7","extensions":[],"alterations":[],"symbol":"Cmaj7"}
+      },
+      {
+        "bar": 6,
+        "chord": {"root":"F","quality":"maj7","extensions":[],"alterations":[],"symbol":"Fmaj7"}
+      },
+      {
+        "bar": 7,
+        "chord": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"}
+      },
+      {
+        "bar": 8,
+        "chord": {"root":"C","quality":"maj7","extensions":[],"alterations":[],"symbol":"Cmaj7"}
+      }
+    ],
+    "melody": [
+      {"id":"b1n1","bar":1,"beat":1,"pitch":"G5","durationBeats":2,"weight":"strong"},
+      {"id":"b1n2","bar":1,"beat":3,"pitch":"E5","durationBeats":1,"weight":"strong"},
+      {"id":"b1n3","bar":1,"beat":4,"pitch":"D5","durationBeats":0.5,"weight":"passing"},
+      {"id":"b1n4","bar":1,"beat":4.5,"pitch":"C5","durationBeats":0.5,"weight":"passing"},
+      {"id":"b2n1","bar":2,"beat":1,"pitch":"E5","durationBeats":2,"weight":"strong"},
+      {"id":"b2n2","bar":2,"beat":3,"pitch":"C5","durationBeats":1,"weight":"strong"},
+      {"id":"b2n3","bar":2,"beat":4,"pitch":"B4","durationBeats":1,"weight":"strong"},
+      {"id":"b3n1","bar":3,"beat":1,"pitch":"F5","durationBeats":1.5,"weight":"strong"},
+      {"id":"b3n2","bar":3,"beat":2.5,"pitch":"E5","durationBeats":0.5,"weight":"passing"},
+      {"id":"b3n3","bar":3,"beat":3,"pitch":"D5","durationBeats":1,"weight":"strong"},
+      {"id":"b3n4","bar":3,"beat":4,"pitch":"C5","durationBeats":1,"weight":"strong"},
+      {"id":"b4n1","bar":4,"beat":1,"pitch":"F5","durationBeats":2,"weight":"strong"},
+      {"id":"b4n2","bar":4,"beat":3,"pitch":"D5","durationBeats":1,"weight":"strong"},
+      {"id":"b4n3","bar":4,"beat":4,"pitch":"B4","durationBeats":1,"weight":"strong"},
+      {"id":"b5n1","bar":5,"beat":1,"pitch":"E5","durationBeats":1,"weight":"strong"},
+      {"id":"b5n2","bar":5,"beat":2,"pitch":"G5","durationBeats":1,"weight":"strong"},
+      {"id":"b5n3","bar":5,"beat":3,"pitch":"E5","durationBeats":2,"weight":"strong"},
+      {"id":"b6n1","bar":6,"beat":1,"pitch":"C5","durationBeats":2,"weight":"strong"},
+      {"id":"b6n2","bar":6,"beat":3,"pitch":"F5","durationBeats":1,"weight":"strong"},
+      {"id":"b6n3","bar":6,"beat":4,"pitch":"D5","durationBeats":1,"weight":"strong"},
+      {"id":"b7n1","bar":7,"beat":1,"pitch":"B4","durationBeats":2,"weight":"strong"},
+      {"id":"b7n2","bar":7,"beat":3,"pitch":"D5","durationBeats":1,"weight":"strong"},
+      {"id":"b7n3","bar":7,"beat":4,"pitch":"F5","durationBeats":1,"weight":"strong"},
+      {"id":"b8n1","bar":8,"beat":1,"pitch":"C5","durationBeats":4,"weight":"strong"}
+    ],
+    "rights": {
+      "kind": "original",
+      "holder": "Itai Lior",
+      "year": 2026
+    }
+  },
+  "rounds": [
+    {
+      "index": 1,
+      "slot": "tonic",
+      "label": "R1 Tonic Sub",
+      "targetBar": 1,
+      "allowedModes": [
+        "single",
+        "split"
+      ],
+      "prevChord": null,
+      "originalChord": {"root":"C","quality":"maj7","extensions":[],"alterations":[],"symbol":"Cmaj7"},
+      "nextChord": {"root":"A","quality":"m7","extensions":[],"alterations":[],"symbol":"Am7"},
+      "featuredMoves": [
+        "relative-sub",
+        "chromatic-mediant"
+      ]
+    },
+    {
+      "index": 2,
+      "slot": "predominant",
+      "label": "R2 Pre-Dominant Sub",
+      "targetBar": 3,
+      "allowedModes": [
+        "single",
+        "split"
+      ],
+      "prevChord": {"root":"A","quality":"m7","extensions":[],"alterations":[],"symbol":"Am7"},
+      "originalChord": {"root":"D","quality":"m7","extensions":[],"alterations":[],"symbol":"Dm7"},
+      "nextChord": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"},
+      "featuredMoves": [
+        "relative-sub",
+        "ii-v-split"
+      ]
+    },
+    {
+      "index": 3,
+      "slot": "dominant",
+      "label": "R3 Dominant Sub",
+      "targetBar": 4,
+      "allowedModes": [
+        "single",
+        "split"
+      ],
+      "prevChord": {"root":"D","quality":"m7","extensions":[],"alterations":[],"symbol":"Dm7"},
+      "originalChord": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"},
+      "nextChord": {"root":"C","quality":"maj7","extensions":[],"alterations":[],"symbol":"Cmaj7"},
+      "featuredMoves": [
+        "tritone-sub",
+        "dim-v7"
+      ]
+    },
+    {
+      "index": 4,
+      "slot": "modal",
+      "label": "R4 Modal/Deceptive Sub",
+      "targetBar": 6,
+      "allowedModes": [
+        "single",
+        "split"
+      ],
+      "prevChord": {"root":"C","quality":"maj7","extensions":[],"alterations":[],"symbol":"Cmaj7"},
+      "originalChord": {"root":"F","quality":"maj7","extensions":[],"alterations":[],"symbol":"Fmaj7"},
+      "nextChord": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"},
+      "featuredMoves": [
+        "modal-interchange",
+        "secondary-dominant"
+      ]
+    },
+    {
+      "index": 5,
+      "slot": "boss",
+      "label": "R5 Boss Split-Bar Turnaround",
+      "targetBar": 7,
+      "allowedModes": [
+        "split"
+      ],
+      "prevChord": {"root":"F","quality":"maj7","extensions":[],"alterations":[],"symbol":"Fmaj7"},
+      "originalChord": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"},
+      "nextChord": {"root":"C","quality":"maj7","extensions":[],"alterations":[],"symbol":"Cmaj7"},
+      "featuredMoves": [
+        "ii-v-split",
+        "backdoor-dominant",
+        "coltrane-pivot"
+      ]
+    }
+  ],
+  "examples": {
+    "1": [
+      {
+        "submission": {
+          "mode": "single",
+          "chord": {"root":"E","quality":"m7","extensions":[],"alterations":[],"symbol":"Em7"}
+        },
+        "expectedMoveId": "relative-sub",
+        "expectedTier": "common",
+        "expected": {"rarityBase":22,"melodyColorBonus":2,"voiceLeadingBonus":4,"total":28}
+      },
+      {
+        "submission": {
+          "mode": "single",
+          "chord": {"root":"Bb","quality":"7","extensions":[],"alterations":[],"symbol":"Bb7"}
+        },
+        "expectedMoveId": "tritone-sub",
+        "expectedTier": "spicy",
+        "expected": {"rarityBase":68,"melodyColorBonus":10,"voiceLeadingBonus":3,"total":81}
+      },
+      {
+        "submission": {
+          "mode": "split",
+          "firstHalf": {"root":"F","quality":"m7","extensions":[],"alterations":[],"symbol":"Fm7"},
+          "secondHalf": {"root":"Bb","quality":"7","extensions":[],"alterations":[],"symbol":"Bb7"}
+        },
+        "expectedMoveId": "tritone-ii-v",
+        "expectedTier": "master",
+        "expected": {"rarityBase":88,"melodyColorBonus":10,"voiceLeadingBonus":5,"total":100}
+      }
+    ],
+    "2": [
+      {
+        "submission": {
+          "mode": "single",
+          "chord": {"root":"F","quality":"maj7","extensions":[],"alterations":[],"symbol":"Fmaj7"}
+        },
+        "expectedMoveId": "relative-sub",
+        "expectedTier": "common",
+        "expected": {"rarityBase":22,"melodyColorBonus":4,"voiceLeadingBonus":4,"total":30}
+      },
+      {
+        "submission": {
+          "mode": "single",
+          "chord": {"root":"Ab","quality":"7","extensions":[],"alterations":[],"symbol":"Ab7"}
+        },
+        "expectedMoveId": "tritone-sub",
+        "expectedTier": "spicy",
+        "expected": {"rarityBase":68,"melodyColorBonus":8,"voiceLeadingBonus":5,"total":81}
+      },
+      {
+        "submission": {
+          "mode": "split",
+          "firstHalf": {"root":"Eb","quality":"m7","extensions":[],"alterations":[],"symbol":"Ebm7"},
+          "secondHalf": {"root":"Ab","quality":"7","extensions":[],"alterations":[],"symbol":"Ab7"}
+        },
+        "expectedMoveId": "tritone-ii-v",
+        "expectedTier": "master",
+        "expected": {"rarityBase":88,"melodyColorBonus":8,"voiceLeadingBonus":6,"total":100}
+      }
+    ],
+    "3": [
+      {
+        "submission": {
+          "mode": "split",
+          "firstHalf": {"root":"D","quality":"m7","extensions":[],"alterations":[],"symbol":"Dm7"},
+          "secondHalf": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"}
+        },
+        "expectedMoveId": "ii-v-split",
+        "expectedTier": "common",
+        "expected": {"rarityBase":30,"melodyColorBonus":4,"voiceLeadingBonus":7,"total":41}
+      },
+      {
+        "submission": {
+          "mode": "single",
+          "chord": {"root":"Db","quality":"7","extensions":[],"alterations":[],"symbol":"Db7"}
+        },
+        "expectedMoveId": "tritone-sub",
+        "expectedTier": "spicy",
+        "expected": {"rarityBase":68,"melodyColorBonus":7,"voiceLeadingBonus":9,"total":84}
+      },
+      {
+        "submission": {
+          "mode": "split",
+          "firstHalf": {"root":"Ab","quality":"m7","extensions":[],"alterations":[],"symbol":"Abm7"},
+          "secondHalf": {"root":"Db","quality":"7","extensions":[],"alterations":[],"symbol":"Db7"}
+        },
+        "expectedMoveId": "tritone-ii-v",
+        "expectedTier": "master",
+        "expected": {"rarityBase":88,"melodyColorBonus":8,"voiceLeadingBonus":8,"total":100}
+      }
+    ],
+    "4": [
+      {
+        "submission": {
+          "mode": "single",
+          "chord": {"root":"D","quality":"m7","extensions":[],"alterations":[],"symbol":"Dm7"}
+        },
+        "expectedMoveId": "relative-sub",
+        "expectedTier": "common",
+        "expected": {"rarityBase":22,"melodyColorBonus":4,"voiceLeadingBonus":7,"total":33}
+      },
+      {
+        "submission": {
+          "mode": "single",
+          "chord": {"root":"F","quality":"m7","extensions":[],"alterations":[],"symbol":"Fm7"}
+        },
+        "expectedMoveId": "modal-interchange",
+        "expectedTier": "smooth",
+        "expected": {"rarityBase":48,"melodyColorBonus":4,"voiceLeadingBonus":7,"total":59}
+      },
+      {
+        "submission": {
+          "mode": "split",
+          "firstHalf": {"root":"Eb","quality":"m7","extensions":[],"alterations":[],"symbol":"Ebm7"},
+          "secondHalf": {"root":"Ab","quality":"7","extensions":[],"alterations":[],"symbol":"Ab7"}
+        },
+        "expectedMoveId": "tritone-ii-v",
+        "expectedTier": "master",
+        "expected": {"rarityBase":88,"melodyColorBonus":10,"voiceLeadingBonus":6,"total":100}
+      }
+    ],
+    "5": [
+      {
+        "submission": {
+          "mode": "split",
+          "firstHalf": {"root":"D","quality":"m7","extensions":[],"alterations":[],"symbol":"Dm7"},
+          "secondHalf": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"}
+        },
+        "expectedMoveId": "ii-v-split",
+        "expectedTier": "common",
+        "expected": {"rarityBase":30,"melodyColorBonus":6,"voiceLeadingBonus":7,"total":43}
+      },
+      {
+        "submission": {
+          "mode": "split",
+          "firstHalf": {"root":"F","quality":"m7","extensions":[],"alterations":[],"symbol":"Fm7"},
+          "secondHalf": {"root":"Bb","quality":"7","extensions":[],"alterations":[],"symbol":"Bb7"}
+        },
+        "expectedMoveId": "backdoor-dominant",
+        "expectedTier": "spicy",
+        "expected": {"rarityBase":80,"melodyColorBonus":6,"voiceLeadingBonus":5,"total":91}
+      },
+      {
+        "submission": {
+          "mode": "split",
+          "firstHalf": {"root":"E","quality":"maj7","extensions":[],"alterations":[],"symbol":"Emaj7"},
+          "secondHalf": {"root":"G","quality":"7","extensions":[],"alterations":[],"symbol":"G7"}
+        },
+        "expectedMoveId": "coltrane-pivot",
+        "expectedTier": "master",
+        "expected": {"rarityBase":92,"melodyColorBonus":4,"voiceLeadingBonus":5,"total":100}
+      }
+    ]
+  }
+}

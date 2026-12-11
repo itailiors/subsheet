@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Rootless / Diminished V7 Stamp">
+  <defs>
+    <filter id="ink-press-dim7" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="37" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" fill="#F5EFE0"/>
+  <g filter="url(#ink-press-dim7)" stroke="#1B498A" fill="none">
+    <circle cx="128" cy="128" r="108" stroke-width="5"/>
+    <circle cx="128" cy="128" r="95" stroke-width="2"/>
+    <circle cx="128" cy="128" r="101.5" stroke-width="10" stroke-dasharray="2.5 5"/>
+    <!-- Architectural dominant arch -->
+    <path d="M68 184 V116 A60 60 0 0 1 188 116 V184 Z" stroke-width="5"/>
+    <path d="M78 176 V116 A50 50 0 0 1 178 116 V176" stroke-width="2.5"/>
+    <!-- 4-point compass diamond -->
+    <polygon points="128,82 140,118 174,128 140,138 128,174 116,138 82,128 116,118" stroke-width="3" fill="#F5EFE0"/>
+    <polygon points="128,82 140,118 128,128" fill="#1B498A" stroke="none"/>
+    <polygon points="174,128 140,138 128,128" fill="#1B498A" stroke="none"/>
+    <polygon points="128,174 116,138 128,128" fill="#1B498A" stroke="none"/>
+    <polygon points="82,128 116,118 128,128" fill="#1B498A" stroke="none"/>
+  </g>
+</svg>

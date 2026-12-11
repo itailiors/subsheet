@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Altered / Upper-Structure Color Stamp">
+  <defs>
+    <filter id="ink-press-alt" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="29" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" fill="#F5EFE0"/>
+  <g filter="url(#ink-press-alt)" stroke="#1B498A" fill="none">
+    <circle cx="128" cy="128" r="108" stroke-width="5"/>
+    <circle cx="128" cy="128" r="96" stroke-width="2.5" stroke-dasharray="10 5"/>
+    <!-- Radiating upper-structure rays -->
+    <g stroke-width="2.5">
+      <line x1="128" y1="82" x2="128" y2="42"/>
+      <line x1="128" y1="82" x2="96" y2="48"/>
+      <line x1="128" y1="82" x2="160" y2="48"/>
+      <line x1="128" y1="82" x2="66" y2="66"/>
+      <line x1="128" y1="82" x2="190" y2="66"/>
+      <line x1="128" y1="82" x2="48" y2="96"/>
+      <line x1="128" y1="82" x2="208" y2="96"/>
+    </g>
+    <!-- Prism + tuning fork -->
+    <polygon points="128,74 82,158 174,158" fill="#F5EFE0" stroke="#1B498A" stroke-width="4.5" stroke-linejoin="miter"/>
+    <path d="M119 98 V126 A9 9 0 0 0 137 126 V98" stroke-width="4.5"/>
+    <line x1="128" y1="135" x2="128" y2="165" stroke-width="5"/>
+    <circle cx="128" cy="167" r="4" fill="#1B498A" stroke="none"/>
+    <!-- # and b symbols -->
+    <text x="58" y="150" fill="#1B498A" stroke="none" font-family="Georgia, serif" font-weight="700" font-size="26">♯</text>
+    <text x="180" y="150" fill="#1B498A" stroke="none" font-family="Georgia, serif" font-weight="700" font-size="28">♭</text>
+    <!-- Solid chord base block -->
+    <path d="M62 178 H194 L176 202 H80 Z" fill="#1B498A" stroke="none"/>
+    <line x1="106" y1="178" x2="106" y2="202" stroke="#F5EFE0" stroke-width="3"/>
+    <line x1="150" y1="178" x2="150" y2="202" stroke="#F5EFE0" stroke-width="3"/>
+  </g>
+</svg>

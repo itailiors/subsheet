@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 48" fill="none" role="img" aria-label="SUB SHEET">
+  <!-- Amber highlighter tape accent behind emblem -->
+  <rect x="6" y="13" width="38" height="22" rx="1.5" fill="#F6BF38" fill-opacity="0.72" transform="rotate(-3 25 24)"/>
+  <!-- Double Real Book barlines + split bar swap mark -->
+  <line x1="8" y1="7" x2="8" y2="41" stroke="currentColor" stroke-width="2.5"/>
+  <line x1="13" y1="7" x2="13" y2="41" stroke="currentColor" stroke-width="1.25"/>
+  <line x1="25" y1="9" x2="25" y2="39" stroke="currentColor" stroke-width="1.25" stroke-dasharray="3 2.5"/>
+  <path d="M16.5 18.5H33.5M30 15L33.5 18.5L30 22" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M33.5 29.5H16.5M20 26L16.5 29.5L20 33" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter"/>
+  <line x1="38" y1="7" x2="38" y2="41" stroke="currentColor" stroke-width="1.25"/>
+  <line x1="43" y1="7" x2="43" y2="41" stroke="currentColor" stroke-width="2.5"/>
+  <!-- Editorial wordmark -->
+  <text x="56" y="30" fill="currentColor" font-family="'Fraunces', Georgia, serif" font-weight="800" font-size="25" letter-spacing="0.06em">SUB SHEET</text>
+  <line x1="56" y1="36" x2="226" y2="36" stroke="currentColor" stroke-width="1.25" stroke-opacity="0.35"/>
+  <text x="56" y="44" fill="currentColor" fill-opacity="0.68" font-family="'JetBrains Mono', monospace" font-weight="600" font-size="7.5" letter-spacing="0.18em">DAILY LEAD-SHEET REHARM</text>
+</svg>

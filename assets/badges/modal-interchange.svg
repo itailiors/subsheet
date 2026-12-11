@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Modal Interchange Stamp">
+  <defs>
+    <filter id="ink-press-mod" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" seed="41" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="hatch-mod" width="7" height="7" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#1B498A" stroke-width="2.6"/>
+    </pattern>
+  </defs>
+  <rect width="256" height="256" fill="#F5EFE0"/>
+  <g filter="url(#ink-press-mod)" stroke="#1B498A" fill="none">
+    <!-- Outer notary seal -->
+    <circle cx="128" cy="128" r="108" stroke-width="5.5"/>
+    <circle cx="128" cy="128" r="97" stroke-width="2"/>
+    <circle cx="128" cy="128" r="89" stroke-width="2.5" stroke-dasharray="2.5 7" stroke-linecap="round"/>
+    <!-- Arched parallel-minor doorway -->
+    <path d="M74 192 V112 A54 54 0 0 1 182 112 V192 Z" stroke-width="4.5" fill="#F5EFE0"/>
+    <path d="M84 192 V114 A44 44 0 0 1 172 114 V192" stroke-width="2"/>
+    <!-- Vertical axis dividing light major sun (left) & parallel minor crescent (right) -->
+    <line x1="128" y1="62" x2="128" y2="192" stroke-width="3"/>
+    <!-- Left: half-sun major rays -->
+    <path d="M128 96 A24 24 0 0 0 128 144 Z" fill="#1B498A" stroke="none"/>
+    <g stroke-width="2.5" stroke-linecap="round">
+      <line x1="100" y1="120" x2="88" y2="120"/>
+      <line x1="104" y1="102" x2="94" y2="94"/>
+      <line x1="104" y1="138" x2="94" y2="146"/>
+    </g>
+    <!-- Right: parallel minor shaded bay & crescent moon -->
+    <path d="M128 70 A44 44 0 0 1 172 114 V192 H128 Z" fill="url(#hatch-mod)" opacity="0.32" stroke="none"/>
+    <path d="M142 98 A20 20 0 1 1 142 142 A14 14 0 1 0 142 98 Z" fill="#1B498A" stroke="none"/>
+    <!-- Threshold bar & flat symbol -->
+    <line x1="62" y1="192" x2="194" y2="192" stroke-width="5" stroke-linecap="square"/>
+    <text x="148" y="177" fill="#1B498A" stroke="none" font-family="Georgia, serif" font-weight="700" font-size="24">♭</text>
+  </g>
+</svg>

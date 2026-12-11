@@ -1,0 +1,24 @@
+{
+  "name": "subsheet",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SUB SHEET: daily lead-sheet substitution game (engine, chart bank, Tone.js audio, UI)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run test && vite build",
+    "sync:lab": "node scripts/sync-lab-tunes.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "8.3.7",
+    "vitest": "5.1.0"
+  },
+  "dependencies": {
+    "tone": "15.1.22"
+  }
+}

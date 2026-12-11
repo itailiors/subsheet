@@ -1,0 +1,228 @@
+/* ==========================================================================
+   SUB SHEET — Production Design Tokens
+   Modern Real Book / Blue Note Lead Sheet meets Architectural Editorial Craft
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..700&family=Fraunces:opsz,wght@9..144,600..900&family=JetBrains+Mono:wght@500;700&display=swap');
+
+:root {
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-ui: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-chord: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', monospace;
+
+  --text-xs: 0.6875rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+
+  --text-chord-cell: 1.125rem;
+  --text-chord-split: 0.9375rem;
+  --text-chord-spotlight: 1.375rem;
+
+  --tracking-tight: -0.025em;
+  --tracking-wide: 0.06em;
+  --tracking-stamp: 0.14em;
+
+  /* Spacing & Ergonomics */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --tap-min: 44px;
+
+  /* Radii & Architectural Borders */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 999px;
+
+  --border-hairline: 1px;
+  --border-barline: 1.5px;
+  --border-frame: 2px;
+  --border-double-heavy: 3px;
+
+  /* Z-index Scale */
+  --z-base: 1;
+  --z-tape: 2;
+  --z-playhead: 10;
+  --z-dock: 30;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-cover: 100;
+  --z-toast: 120;
+
+  /* Motion Timings & Curves */
+  --dur-instant: 90ms;
+  --dur-fast: 160ms;
+  --dur-normal: 240ms;
+  --dur-slow: 360ms;
+  --dur-stamp: 420ms;
+  --dur-score: 520ms;
+
+  --ease-crisp: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-stamp: cubic-bezier(0.18, 1.32, 0.34, 1);
+  --ease-playhead: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --ease-clash: cubic-bezier(0.36, 0.07, 0.19, 0.97);
+}
+
+/* --------------------------------------------------------------------------
+   Theme 1: Archival Lead-Sheet Paper (Light Default)
+   -------------------------------------------------------------------------- */
+:root,
+[data-theme='paper'] {
+  color-scheme: light;
+
+  --bg-canvas: #F5EFE0;
+  --bg-sheet: #FBF8F1;
+  --bg-well: #ECE4D2;
+  --bg-well-deep: #E3D9C3;
+
+  --ink-primary: #1A1714;
+  --ink-secondary: #4F473E;
+  --ink-muted: #756B5E;
+
+  --accent-bluenote: #1B366B;
+  --accent-bluenote-soft: #E4EAF5;
+  --accent-bluenote-ink: #FFFFFF;
+
+  --barline: #1A1714;
+  --hairline: rgba(26, 23, 20, 0.20);
+  --hairline-strong: rgba(26, 23, 20, 0.42);
+
+  --tape-bg: rgba(246, 191, 56, 0.26);
+  --tape-solid: #F6BF38;
+  --tape-border: #C97A00;
+  --tape-text: #5E3700;
+
+  --playhead-bar: rgba(27, 54, 107, 0.11);
+  --playhead-line: #1B366B;
+
+  --shadow-press: 2px 2px 0 #1A1714;
+  --shadow-chip: 1px 1px 0 rgba(26, 23, 20, 0.35);
+  --shadow-modal: 4px 4px 0 #1A1714;
+
+  /* Krillion Rarity Tiers */
+  --tier-common-fg: #1B633F;
+  --tier-common-bg: #E3F2E8;
+  --tier-common-border: #1B633F;
+
+  --tier-smooth-fg: #1B498A;
+  --tier-smooth-bg: #E1ECF9;
+  --tier-smooth-border: #1B498A;
+
+  --tier-spicy-fg: #B44314;
+  --tier-spicy-bg: #FCE8DE;
+  --tier-spicy-border: #B44314;
+
+  --tier-master-fg: #6A227A;
+  --tier-master-bg: #F3E4F7;
+  --tier-master-border: #6A227A;
+
+  /* Feedback Semantics */
+  --none-fg: #4A463E;
+  --none-accent: #8A6314;
+  --none-bg: #EFEAE0;
+  --none-border: #8B8273;
+
+  --clash-fg: #A81E2C;
+  --clash-bg: #FCE6E8;
+  --clash-border: #A81E2C;
+
+  --legal-fg: #1B633F;
+  --legal-bg: #E3F2E8;
+  --legal-border: #1B633F;
+
+  --paper-grain-opacity: 0.55;
+}
+
+/* --------------------------------------------------------------------------
+   Theme 2: Late-Night Jazz Club (Dark First-Class)
+   -------------------------------------------------------------------------- */
+[data-theme='club'] {
+  color-scheme: dark;
+
+  --bg-canvas: #14110E;
+  --bg-sheet: #1E1914;
+  --bg-well: #27211B;
+  --bg-well-deep: #100D0B;
+
+  --ink-primary: #F5EFE0;
+  --ink-secondary: #C7BCAE;
+  --ink-muted: #9C907F;
+
+  --accent-bluenote: #7AA5F2;
+  --accent-bluenote-soft: #192438;
+  --accent-bluenote-ink: #0F1726;
+
+  --barline: #D9CEBC;
+  --hairline: rgba(245, 239, 224, 0.18);
+  --hairline-strong: rgba(245, 239, 224, 0.42);
+
+  --tape-bg: rgba(230, 172, 57, 0.18);
+  --tape-solid: #E6AC39;
+  --tape-border: #E6AC39;
+  --tape-text: #F7CD72;
+
+  --playhead-bar: rgba(122, 165, 242, 0.16);
+  --playhead-line: #7AA5F2;
+
+  --shadow-press: 2px 2px 0 #090705;
+  --shadow-chip: 1px 1px 0 #090705;
+  --shadow-modal: 4px 4px 0 #090705;
+
+  /* Krillion Rarity Tiers */
+  --tier-common-fg: #5CD194;
+  --tier-common-bg: #142A1F;
+  --tier-common-border: #5CD194;
+
+  --tier-smooth-fg: #6CAEFF;
+  --tier-smooth-bg: #142338;
+  --tier-smooth-border: #6CAEFF;
+
+  --tier-spicy-fg: #FF9457;
+  --tier-spicy-bg: #331B11;
+  --tier-spicy-border: #FF9457;
+
+  --tier-master-fg: #D68FFF;
+  --tier-master-bg: #2A1733;
+  --tier-master-border: #D68FFF;
+
+  /* Feedback Semantics */
+  --none-fg: #DDD5C7;
+  --none-accent: #E8B84B;
+  --none-bg: #26221C;
+  --none-border: #8C7F6E;
+
+  --clash-fg: #FF7A85;
+  --clash-bg: #361519;
+  --clash-border: #FF7A85;
+
+  --legal-fg: #5CD194;
+  --legal-bg: #142A1F;
+  --legal-border: #5CD194;
+
+  --paper-grain-opacity: 0.25;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-instant: 1ms;
+    --dur-fast: 1ms;
+    --dur-normal: 1ms;
+    --dur-slow: 1ms;
+    --dur-stamp: 1ms;
+    --dur-score: 1ms;
+  }
+}

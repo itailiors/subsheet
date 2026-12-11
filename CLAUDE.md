@@ -1,0 +1,4 @@
+- Regenerate the Lab tunes file with `node scripts/sync-lab-tunes.mjs <path>`; do not edit it by hand.
+- Run `npm run check` to typecheck, test and build the project.
+- Do not trust the voice-leading numbers in `docs/reference/step1-reference.ts`; they predate the widened bonus.
+- Use no `backdrop-filter` blur cards and no purple or cyan gradients.

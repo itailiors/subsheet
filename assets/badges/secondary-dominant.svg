@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Secondary Dominant Stamp">
+  <defs>
+    <filter id="ink-press-sec" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" seed="17" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <rect width="256" height="256" fill="#F5EFE0"/>
+  <g filter="url(#ink-press-sec)">
+    <polygon points="84,22 172,22 234,84 234,172 172,234 84,234 22,172 22,84" fill="none" stroke="#1B633F" stroke-width="6" stroke-linejoin="miter"/>
+    <polygon points="88,33 168,33 223,88 223,168 168,223 88,223 33,168 33,88" fill="none" stroke="#1B633F" stroke-width="2.2"/>
+    <line x1="106" y1="62" x2="106" y2="194" stroke="#1B633F" stroke-width="5"/>
+    <rect x="148" y="88" width="52" height="80" fill="#1B633F"/>
+    <path d="M56 150 L166 122" stroke="#F5EFE0" stroke-width="14" stroke-linecap="square"/>
+    <path d="M56 150 L162 123" stroke="#1B633F" stroke-width="9" stroke-linecap="square"/>
+    <polygon points="184,117 138,100 148,125 142,150" fill="#1B633F" stroke="#F5EFE0" stroke-width="3"/>
+  </g>
+</svg>
